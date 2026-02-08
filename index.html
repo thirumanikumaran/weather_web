@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Grand Weather</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+  <form id="searchForm">
+    <input type="text" id="cityInput" placeholder="Enter city">
+    <button>Search</button>
+  </form>
+
+  <h2 class="city">City </h2>
+  <h1 class="temp">--°C <span class="emoji"></span></h1>
+  <p class="desc">---</p>
+
+  <div class="info">
+    <p>Humidity: <span class="humidity">--</span>% 💧</p>
+    <p>Wind: <span class="wind">--</span> km/h 💨</p>
+  </div>
+</div>
+
+<div id="rain"></div>
+<div id="snow"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

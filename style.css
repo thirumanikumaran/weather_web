@@ -1,0 +1,108 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI',sans-serif;
+}
+
+body{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  transition:1.5s;
+  overflow:hidden;
+}
+
+/* THEMES */
+body.morning{
+  background:linear-gradient(#ffdd00,#87ceeb);
+}
+
+body.evening{
+  background:linear-gradient(#ff512f,#dd2476);
+}
+
+body.night{
+  background:linear-gradient(#0f2027,#203a43,#2c5364);
+}
+
+body.morning-rain{
+  background:linear-gradient(#4facfe,#00f2fe);
+}
+
+body.evening-rain{
+  background:linear-gradient(#667db6,#0082c8);
+}
+
+body.night-rain{
+  background:linear-gradient(#141e30,#243b55);
+}
+
+body.morning-snow{
+  background:linear-gradient(#e6dada,#274046);
+}
+
+body.evening-snow{
+  background:linear-gradient(#bdc3c7,#2c3e50);
+}
+
+body.night-snow{
+  background:linear-gradient(#000428,#004e92);
+}
+
+/* CARD */
+.card{
+  background:rgba(255,255,255,0.25);
+  backdrop-filter:blur(20px);
+  padding:35px;
+  width:320px;
+  border-radius:25px;
+  color:white;
+  text-align:center;
+  box-shadow:0 15px 40px rgba(0,0,0,0.3);
+  z-index:10;
+}
+
+form{
+  display:flex;
+  gap:10px;
+}
+
+input,button{
+  padding:10px;
+  border:none;
+  border-radius:12px;
+}
+
+button{
+  background:white;
+  cursor:pointer;
+}
+
+.temp{
+  font-size:60px;
+  margin:10px 0;
+}
+
+/* RAIN */
+#rain .drop{
+  position:fixed;
+  top:-20px;
+  width:2px;
+  height:20px;
+  background:white;
+  animation:fall linear infinite;
+}
+
+/* SNOW */
+.snowflake{
+  position:fixed;
+  top:-20px;
+  font-size:18px;
+  animation:fall linear infinite;
+}
+
+@keyframes fall{
+  to{transform:translateY(110vh);}
+}
